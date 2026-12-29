@@ -1,0 +1,1 @@
+<a href="https://github.com/acortes-vcf/proyectos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portada-oscuro.svg"><img src="assets/portada-claro.svg" width="100%" alt="Aarón Cortés, AI | IT Developer. Proyectos: 4 en producción, 2 en desarrollo, 1 en pausa"></picture></a>
